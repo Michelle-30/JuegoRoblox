@@ -1,36 +1,38 @@
-# JuegoRoblox
-Rosa Areli Agustín Antolín
-Dayan Michelle Alvarez Arévalo
-Irán Macías Moreno
-Alexis Jesus Valdes Diaz
+# Quizland Programación
 
+Videojuego educativo desarrollado en Roblox Studio con lenguaje Luau. Permite reforzar fundamentos de lógica y programación mediante preguntas generadas de forma dinámica con inteligencia artificial, ofreciendo un modo competitivo multijugador y un modo solitario sobre rieles.
 
-Export of functional source code from the Roblox Studio project.
+## Integrantes del equipo
 
-```text
-JuegoRoblox/
-|-- ReplicatedStorage/
-|   `-- Config.lua - Configures timings, points, and minimum players.
-|-- ServerScriptService/
-|   |-- BancoRespaldo.lua - Fallback question bank.
-|   |-- GameManager.server.lua - Manages lobby, quiz rounds, answers, scores, and podium.
-|   |-- PreguntasIA.lua - Requests and validates AI-generated question batches.
-|   |-- Puntos.lua - Calculates scores, streaks, and rankings.
-|   |-- Temas.lua - Defines topics and selects balanced batches without recent repeats.
-|   `-- TrenManager.server.lua - Controls the solo train ride, questions, and speed.
-|-- StarterPlayer/
-|   `-- StarterPlayerScripts/
-|       |-- ControlMusica.client.lua - Adjusts music based on player location and toggle.
-|       |-- UIPodio.client.lua - Displays the final podium and player result.
-|       |-- UIPregunta.client.lua - Displays questions, options, timer, and result.
-|       |-- UIPuntos.client.lua - Updates the points interface.
-|       |-- UIRanking.client.lua - Displays each round ranking.
-|       |-- UIReloj.client.lua - Displays the lobby countdown.
-|       `-- UITren.client.lua - Question and answer interface for solo train mode.
-`-- Workspace/
-    `-- TrenSolitario/
-        `-- Meta/
-            `-- PortalRegreso/
-                `-- TeleportToSpawn.server.lua - Returns players to the spawn point when they touch the portal.
-`-- README.md
-```
+- Rosa Areli Agustín Antolín
+- Dayan Michelle Alvarez Arévalo
+- Irán Macías Moreno
+- Alexis Jesus Valdes Diaz
+
+## Estructura del proyecto
+
+- JuegoRoblox/
+  - ReplicatedStorage/
+    - Config.lua — Configura los tiempos de cada ronda, los puntajes por acierto y el mínimo de jugadores para iniciar una partida.
+  - ServerScriptService/
+    - BancoRespaldo.lua — Almacena un banco local de preguntas de programación por si falla la conexión con la inteligencia artificial.
+    - GameManager.server.lua — Administra la sala de espera, las rondas de preguntas, la validación de respuestas, los puntajes y el podio final.
+    - PreguntasIA.lua — Solicita y valida los lotes de preguntas nuevas generadas por la inteligencia artificial.
+    - Puntos.lua — Calcula los puntajes acumulados, las rachas de respuestas correctas y la clasificación.
+    - Temas.lua — Define los temas de programación y selecciona lotes equilibrados evitando repetir preguntas recientes.
+    - TrenManager.server.lua — Controla el recorrido del tren en modo solitario, el envío de preguntas durante el trayecto y la velocidad del carrito.
+  - StarterPlayer/
+    - StarterPlayerScripts/
+      - ControlMusica.client.lua — Ajusta la música de fondo según la ubicación del jugador y permite activarla o silenciarla.
+      - UIPodio.client.lua — Muestra en pantalla el podio final y los resultados individuales al concluir la partida.
+      - UIPregunta.client.lua — Muestra la tarjeta de cada pregunta, las cuatro opciones de respuesta, el temporizador y el resultado.
+      - UIPuntos.client.lua — Actualiza en tiempo real el marcador de puntos del jugador.
+      - UIRanking.client.lua — Muestra la tabla de posiciones al finalizar cada ronda.
+      - UIReloj.client.lua — Muestra la cuenta regresiva en la sala de espera antes de iniciar.
+      - UITren.client.lua — Controla la interfaz de preguntas y respuestas exclusiva para el modo solitario sobre el tren.
+  - Workspace/
+    - TrenSolitario/
+      - Meta/
+        - PortalRegreso/
+          - TeleportToSpawn.server.lua — Regresa al jugador al punto de inicio cuando llega a la meta y toca el portal de regreso.
+  - README.md — Documento informativo con la descripción del proyecto, los integrantes y la función de cada archivo.
